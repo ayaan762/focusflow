@@ -1,0 +1,9 @@
+# dashboard
+dashboard/node_modules
+dashboard/dist
+dashboard/.env
+dashboard/.env.local
+
+# misc
+.DS_Store
+Thumbs.db

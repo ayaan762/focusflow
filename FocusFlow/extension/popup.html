@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>FocusFlow Blocker</title>
+    <style>
+      body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;padding:12px;min-width:260px}
+      h1{font-size:14px;margin:0 0 6px}
+      .muted{color:#6b7280;font-size:12px}
+      .row{display:flex;gap:8px;margin-top:10px}
+      button{flex:1;border:1px solid #e5e7eb;background:#fff;padding:8px 10px;border-radius:10px;font-weight:700;cursor:pointer}
+      button:hover{background:#f9fafb}
+      .primary{background:#4f46e5;border-color:#4f46e5;color:#fff}
+      .primary:hover{background:#4338ca}
+      .pill{display:inline-flex;padding:3px 8px;border-radius:999px;background:#eef2ff;color:#3730a3;border:1px solid #e0e7ff;font-size:11px}
+    </style>
+  </head>
+  <body>
+    <h1>FocusFlow Blocker</h1>
+    <div class="muted">Blocks domains from your blocklist.</div>
+    <div style="margin-top:8px"><span class="pill" id="countPill">…</span></div>
+    <div class="row">
+      <button class="primary" id="applyBtn">Apply</button>
+      <button id="optionsBtn">Options</button>
+    </div>
+    <div class="muted" style="margin-top:10px" id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>

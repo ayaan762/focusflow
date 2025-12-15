@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>FocusFlow Blocker Options</title>
+    <style>
+      body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:#f6f7fb;color:#111827}
+      .wrap{max-width:860px;margin:0 auto;padding:22px}
+      .card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px;box-shadow:0 4px 18px rgba(17,24,39,0.06)}
+      h1{font-size:18px;margin:0 0 6px}
+      .muted{color:#6b7280;font-size:13px}
+      textarea{width:100%;border:1px solid #e5e7eb;border-radius:12px;padding:10px;font-size:14px;outline:none;margin-top:12px}
+      textarea:focus{border-color:#a5b4fc;box-shadow:0 0 0 4px rgba(99,102,241,0.15)}
+      .row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+      button{border:1px solid #e5e7eb;background:#fff;padding:9px 12px;border-radius:12px;font-weight:700;cursor:pointer}
+      button:hover{background:#f9fafb}
+      .primary{background:#4f46e5;border-color:#4f46e5;color:#fff}
+      .primary:hover{background:#4338ca}
+      .danger{border-color:#fecaca;color:#991b1b}
+      .danger:hover{background:#fef2f2}
+      input{width:100%;border:1px solid #e5e7eb;border-radius:12px;padding:10px;font-size:14px;outline:none}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>FocusFlow Blocker — Options</h1>
+        <div class="muted">Enter one domain per line. Example: <code>youtube.com</code></div>
+
+        <textarea id="list" rows="14" spellcheck="false"></textarea>
+
+        <div class="row">
+          <button class="primary" id="saveBtn">Save</button>
+          <button id="applyBtn">Apply now</button>
+          <button id="exportBtn">Export JSON</button>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="muted">Import JSON (expects <code>{"blocklist":[...]}</code>)</div>
+          <input id="importInput" placeholder='Paste JSON here…' />
+          <div class="row">
+            <button id="importBtn">Import</button>
+            <button class="danger" id="resetBtn">Reset defaults</button>
+          </div>
+        </div>
+
+        <div class="muted" style="margin-top:10px" id="status"></div>
+      </div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>
